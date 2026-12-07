@@ -1,0 +1,128 @@
+/* header start */
+body {
+    background-color: antiquewhite;
+    /* color: beige; */
+}
+
+hr {
+    margin: 15px;
+}
+
+.header {
+    background-color: rgb(74, 24, 24);
+    color: beige;
+    text-align: center;
+    padding: 10px 0 10px 0;
+    margin: 40px;
+    font-size: large;
+    border-radius: 10px;
+}
+
+.header h1 {
+    color: beige;
+}
+
+p {
+    font-size: x-large;
+}
+
+.header-card a {
+    display: inline-block;
+    padding: 10px 40px 10px 40px;
+    border-radius: 10px;
+    background-color: beige;
+    margin: 20px;
+}
+
+/* header end */
+
+/* about me start  */
+.about-me {
+    text-align: center;
+    display: inline-block;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: wheat;
+    margin: 20px;
+    color: black;
+
+}
+
+.about-me img {
+    float: left;
+    margin: 20px;
+    border-radius: 50%;
+}
+
+.about-me p {
+    text-align: center;
+    padding-top: 10%;
+}
+
+.about-me a {
+    display: inline-block;
+    padding: 10px 40px 10px 40px;
+    border-radius: 10px;
+    background-color: burlywood;
+    margin: 20px;
+}
+
+/* about me end  */
+
+/*skills start */
+
+.skills {
+    width: 1310px;
+    display: inline-block;
+    padding: 10px 10px;
+    border-radius: 10px;
+    background-color: wheat;
+    margin: 20px;
+    color: black;
+    text-align: center;
+}
+
+.skills h3 {
+    display: inline-block;
+    padding: 100px;
+    border-radius: 10px;
+    background-color: burlywood;
+    margin: 30px;
+    text-align: center;
+}
+
+.experience {
+    width: 1310px;
+    display: inline-block;
+    padding: 25px 20px;
+    border-radius: 10px;
+    background-color: wheat;
+    margin: 20px;
+    color: black;
+    font-size: x-large;
+    text-align: left;
+}
+
+.experience img {
+    float: left;
+    margin: 20px;
+    border-radius: 25%;
+    width: 100px;
+    height: auto;
+}
+
+.contact {
+    background-color: wheat;
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin: 20px;
+    color: black;
+}
+
+.contact a {
+    display: inline-block;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: beige;
+    margin: 10px;
+}
